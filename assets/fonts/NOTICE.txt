@@ -1,0 +1,8 @@
+Open Sans
+Digitized data copyright (c) 2010-2011, Google Corporation.
+Licensed under the Apache License, Version 2.0; see LICENSE.txt.
+Source: https://www.opensans.com/
+
+The supplied WOFF files are format-converted Latin / Latin Extended subsets of
+OpenSans-CondBold.ttf, OpenSans-Regular.ttf, and OpenSans-Semibold.ttf.
+Glyph shapes are unmodified. Prepared for the strapodrums website.
