@@ -1,6 +1,6 @@
 # strapodrums — GitHub Pages edition
 
-This folder is the complete strapodrums website. It includes MEDEA in Limassol, Cyprus; Dying of Thirst in Montreal, Canada; and St. Mincer, Straposféra and Choré Vzťahy in Prague, Czechia, with the original releases and performances plus MEDEA's “Sergio.”
+This folder is the complete strapodrums website. It includes MEDEA in Cyprus; Dying of Thirst in Canada; and St. Mincer, Straposféra and Choré Vzťahy in Czechia, with the original releases and performances plus MEDEA's “Sergio.” Videos are available within each band's expandable collection, with a featured performance accessible through “Watch me play” in the hero.
 
 ## Publish free on GitHub Pages
 
@@ -26,7 +26,7 @@ The dialog also includes a direct “Watch on YouTube” link. YouTube controls 
 
 ## Edit the content
 
-The live page is `index.html`, the design is `styles.css`, and the mobile menu, video filters and dialog are in `app.js`. You can edit these directly. `content.json` and `build.py` are included as optional editable source; they are not required for visitors to use the site.
+The live page is `index.html`, the design is `styles.css`, and the mobile menu and video player dialog are in `app.js`. You can edit these directly. `content.json` and `build.py` are included as optional editable source; they are not required for visitors to use the site.
 
 To change the band collection, locations or releases, edit `content.json`. Page structure, hero copy and the featured MEDEA section are in the `build.py` template. Then, from this folder, regenerate the page with:
 
@@ -44,4 +44,4 @@ Images are local WebP files. Fonts are hosted locally, with license and attribut
 
 ## Location labels
 
-City and country labels describe each band's location. Individual performance listings retain their venue locations, so St. Mincer's Prague band location and its live recording in Košice, Slovakia both remain accurate to the supplied portfolio.
+Country labels describe where each band is based. Individual performance titles retain the venue and country, so St. Mincer's Czechia label and its recording at Collosseum in Slovakia remain distinct.

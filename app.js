@@ -11,8 +11,6 @@
   const frame = document.getElementById('video-frame');
   const title = document.getElementById('video-title');
   const external = document.getElementById('video-external');
-  const filterButtons = [...document.querySelectorAll('[data-video-filter]')];
-  const videoCards = [...document.querySelectorAll('[data-video-band]')];
   let returnFocus = null;
   let previousOverflow = '';
   let scrollQueued = false;
@@ -75,25 +73,10 @@
     setMenu(false);
   }
 
-  function filterVideos(band) {
-    let visible = 0;
-    for (const card of videoCards) {
-      card.hidden = band !== 'all' && card.dataset.videoBand !== band;
-      if (!card.hidden) visible += 1;
-    }
-    for (const button of filterButtons) {
-      button.setAttribute('aria-pressed', String(button.dataset.videoFilter === band));
-    }
-    const status = document.getElementById('video-filter-status');
-    if (status) status.textContent = visible + (visible === 1 ? ' video' : ' videos');
-  }
-
   document.addEventListener('click', event => {
     const target = event.target instanceof Element ? event.target : event.target.parentElement;
     if (!target) return;
     if (nav && nav.contains(target) && target.closest('a')) setMenu(false);
-    const filter = target.closest('[data-video-filter]');
-    if (filter && filterButtons.includes(filter)) filterVideos(filter.dataset.videoFilter);
     const link = target.closest('a[data-video-id]');
     if (link && event.button === 0 && !event.metaKey && !event.ctrlKey
       && !event.shiftKey && !event.altKey && !event.defaultPrevented) openVideo(event, link);

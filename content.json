@@ -43,7 +43,7 @@
       "current": false,
       "url": "https://linktr.ee/dyingofthirst",
       "image": "assets/dying-of-thirst.webp",
-      "description": "A demo, a single, a music video and live performances in Montreal.",
+      "description": "A demo, a single, a music video and live performances in Canada.",
       "media": [
         {
           "id": "437690903",
@@ -95,7 +95,7 @@
         },
         {
           "id": "437689690",
-          "title": "Live at Turbo Haüs, Montreal, Canada",
+          "title": "Live at Turbo Haüs, Canada",
           "type": "video",
           "year": null,
           "url": "https://www.youtube.com/watch?v=N0w00ZkBcM4",
@@ -111,7 +111,7 @@
         },
         {
           "id": "437690152",
-          "title": "Live at Traxide, Montreal, Canada",
+          "title": "Live at Traxide, Canada",
           "type": "video",
           "year": null,
           "url": "https://www.youtube.com/watch?v=rYw3sZx0hCk",
@@ -127,7 +127,7 @@
         },
         {
           "id": "437690445",
-          "title": "Live at Hemisphere Gauche, Montreal, Canada",
+          "title": "Live at Hemisphere Gauche, Canada",
           "type": "video",
           "year": null,
           "url": "https://www.youtube.com/watch?v=5aaLZO-bK84",
@@ -151,7 +151,7 @@
       "current": false,
       "url": "https://www.facebook.com/st.mincer",
       "image": "assets/st-mincer.webp",
-      "description": "Two full albums, a single, and live performances in Prague and Košice.",
+      "description": "Two full albums, a single, and live performances in Czechia and Slovakia.",
       "media": [
         {
           "id": "437695096",
@@ -203,7 +203,7 @@
         },
         {
           "id": "437577938",
-          "title": "Live at Cross Club, Prague, Czechia",
+          "title": "Live at Cross Club, Czechia",
           "type": "video",
           "year": null,
           "url": "https://www.youtube.com/watch?v=tmpWT7Nilzg",
@@ -219,7 +219,7 @@
         },
         {
           "id": "437710913",
-          "title": "Live at Collosseum, Košice, Slovakia",
+          "title": "Live at Collosseum, Slovakia",
           "type": "video",
           "year": null,
           "url": "https://www.youtube.com/watch?v=v5DalfPSmq8",
@@ -243,7 +243,7 @@
       "current": false,
       "url": "https://www.facebook.com/straposfera",
       "image": "assets/straposfera.webp",
-      "description": "Špatnej Pól and a live performance at Kain in Prague.",
+      "description": "Špatnej Pól and a live performance at Kain in Czechia.",
       "media": [
         {
           "id": "437576350",
@@ -263,7 +263,7 @@
         },
         {
           "id": "437708139",
-          "title": "Live at Kain, Prague, Czechia",
+          "title": "Live at Kain, Czechia",
           "type": "video",
           "year": null,
           "url": "https://youtu.be/baPaj-YEALo",
