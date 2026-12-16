@@ -16,6 +16,32 @@
   <link rel="preload" href="assets/fonts/sans-regular.woff" as="font" type="font/woff" crossorigin>
   <link rel="stylesheet" href="styles.css">
   <script src="app.js" defer></script>
+  <style>
+    /* Mobile overflow fix; all original content and descriptions retained. */
+    @media (max-width: 767px) {
+      html, body { max-width: 100%; overflow-x: clip; }
+      .hero-grid, .hero-copy, .hero-photo { min-width: 0; max-width: 100%; }
+      .hero h1, #hero-title {
+        font-size: clamp(3.1rem, 15vw, 6.5rem) !important;
+        line-height: .96 !important;
+        letter-spacing: -.055em !important;
+        max-width: 100%;
+        white-space: normal !important;
+        overflow-wrap: normal;
+      }
+      #hero-title span { display: block; }
+      .hero-actions { display: flex; flex-wrap: wrap; gap: .75rem; }
+      .hero-actions .button { max-width: 100%; }
+      .hero-description, .hero-tagline { max-width: 100%; }
+      .wordmark { min-width: 0; }
+      .wordmark > span { min-width: 0; }
+      .header-inner { min-width: 0; }
+    }
+    @media (max-width: 360px) {
+      .hero h1, #hero-title { font-size: 14vw !important; }
+    }
+  </style>
+
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
